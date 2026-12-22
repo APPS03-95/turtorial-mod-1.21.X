@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "turtorial-mod",
+	"version": "${version}",
+	"name": "Tutorial Mod",
+	"description": "Following tutorial. First Mod",
+	"authors": [
+		"APPS03!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/APPS03-95/Mods.git"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/turtorial-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"apps03.turtorial.mod.TurtorialMod"
+		],
+		"fabric-datagen": [
+			"apps03.turtorial.mod.TurtorialModDataGenerator"
+		],
+		"Client": [
+			"apps03.turtorial.mod.TurtorialModClient"
+		]
+	},
+	"mixins": [
+		"turtorial-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
